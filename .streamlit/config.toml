@@ -1,0 +1,7 @@
+# Pas de section [theme] : en Streamlit 1.49 elle verrouille l'app en clair.
+# Le style est dans src/qcm/ui.py, et le mode clair/sombre suit le système.
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
